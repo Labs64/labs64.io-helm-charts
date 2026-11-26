@@ -2,7 +2,7 @@
 """Helm chart authoring checklist (roadmap item 30) — a gate that runs, not prose.
 
 Four categories, each grounded in an incident or convention already established
-in this codebase (see AGENTS.md / OBSERVABILITY.md / DATABASES.md):
+in this codebase (see AGENTS.md / https://labs64.io/docs/development/observability.html / https://labs64.io/docs/operate-manage/databases-persistence/database-per-service/):
 
   1. Ingress annotations / no rogue Ingress. `chart-libs.gateway-routes` is the
      ONLY place allowed to emit `kind: Ingress` — it hard-fails at render time
