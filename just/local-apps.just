@@ -1,4 +1,4 @@
-# Group `local apps` (docs/justfiles.md in labs64.io-workspace). Imported by the justfile.
+# Group `local apps` (development/justfiles.md in labs64.io-docs). Imported by the justfile.
 
 # Install all Labs64.IO apps (and keep an already installed checkout or reporting in step)
 [group('local apps')]

@@ -1,4 +1,4 @@
-# Group `local stack` (docs/justfiles.md in labs64.io-workspace). Imported by the justfile.
+# Group `local stack` (development/justfiles.md in labs64.io-docs). Imported by the justfile.
 
 # Create the local k3d cluster and registry, or start them again if they are stopped
 [group('local stack')]

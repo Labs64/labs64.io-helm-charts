@@ -1,4 +1,4 @@
-# Group `local tools` (docs/justfiles.md in labs64.io-workspace). Imported by the justfile.
+# Group `local tools` (development/justfiles.md in labs64.io-docs). Imported by the justfile.
 
 # Install the core tools and the identity provider selected in the overrides
 [group('local tools')]

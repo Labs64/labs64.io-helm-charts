@@ -71,7 +71,7 @@ profile — evaluate a single module against the shared local toolset (`just ins
 ## Build, run, test
 
 `just` lists the recipes by group; from the workspace the same recipes are `just helm-charts <recipe>`. The justfile
-follows the ecosystem convention (labs64.io-workspace `docs/justfiles.md`): settings and variables in `justfile`, every
+follows the ecosystem convention (`labs64.io-docs/development/justfiles.md`): settings and variables in `justfile`, every
 recipe in `just/<group>.just` (`local-stack`, `local-apps`, `local-tools`, `charts`, `quality-gates`, `setup`).
 
 ```bash
@@ -177,7 +177,7 @@ secret's value. To check one, `gh api repos/Labs64/labs64.io-helm-charts --jq .p
 | Bump a chart (+ everything vendoring it) | `just bump <chart> [patch\|minor\|major]` |
 | Release digest propagation | `scripts/update-chart-images.py` + `.github/workflows/labs64io-chart-image-update.yml` |
 | Observability wiring / collector pipelines | `labs64.io-docs/development/observability.md` + `overrides/opentelemetry/` |
-| A `just` recipe (add, change, rename) | `just/<group>.just` per labs64.io-workspace `docs/justfiles.md`; a renamed one keeps a failing stub in `just/renamed.just` |
+| A `just` recipe (add, change, rename) | `just/<group>.just` per `labs64.io-docs/development/justfiles.md`; a renamed one keeps a failing stub in `just/renamed.just` |
 
 ## Working rules for every change
 

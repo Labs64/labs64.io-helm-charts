@@ -1,4 +1,4 @@
-# Group `quality gates` (docs/justfiles.md in labs64.io-workspace). Imported by the justfile.
+# Group `quality gates` (development/justfiles.md in labs64.io-docs). Imported by the justfile.
 
 # What the pull-request check (.github/workflows/labs64io-lint-charts.yml) runs, in the same order: each of its
 # steps calls one of these recipes. Needs helm with the schema plugin, Docker (for helm-docs), python3 with pyyaml

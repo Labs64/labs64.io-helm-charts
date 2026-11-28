@@ -20,7 +20,7 @@ default:
     @echo 'labs64.io-helm-charts: the local cluster, chart authoring and the chart gates. From the workspace: just helm-charts <recipe>'
     @just --list --unsorted --list-heading ''
 
-# Recipes by group (docs/justfiles.md in labs64.io-workspace): one file per group, in list order.
+# Recipes by group (development/justfiles.md in labs64.io-docs): one file per group, in list order.
 import 'just/setup.just'
 import 'just/local-stack.just'
 import 'just/local-apps.just'

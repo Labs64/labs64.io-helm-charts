@@ -1,4 +1,4 @@
-# Group `setup` (docs/justfiles.md in labs64.io-workspace). Imported by the justfile.
+# Group `setup` (development/justfiles.md in labs64.io-docs). Imported by the justfile.
 
 # Create missing local secret files from their .example templates
 [group('setup')]

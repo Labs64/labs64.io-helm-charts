@@ -1,4 +1,4 @@
-# Group `charts` (docs/justfiles.md in labs64.io-workspace). Imported by the justfile.
+# Group `charts` (development/justfiles.md in labs64.io-docs). Imported by the justfile.
 
 # Print the chart version that helmfile.yaml.gotmpl pins for a release
 [group('charts')]
