@@ -248,11 +248,13 @@ migrationJob:
 applicationYaml:
   # -- Payment Gateway application properties bound under the Spring prefix `payment-gateway`
   payment-gateway:
+    # -- Duration of the payment execution lease used when coordinating payment operations
+    execution-lease-duration: "${PAYMENT_GATEWAY_EXECUTION_LEASE_DURATION:PT5M}"
     # -- Generic HTTP idempotency storage and processing recovery
     idempotency:
       # -- Lifetime of completed and in-progress idempotency records in Redis
       redis-ttl: "${IDEMPOTENCY_REDIS_TTL:PT3H}"
-      # -- Time after which another identical request may take over an abandoned PROCESSING record
+      # -- Time before an abandoned reservation can be reclaimed; an execution with an unknown outcome is not retried automatically
       processing-timeout: "${IDEMPOTENCY_PROCESSING_TIMEOUT:PT5M}"
   # -- Spring configuration
   spring:
@@ -264,6 +266,10 @@ applicationYaml:
       url: "jdbc:postgresql://{{ if and .Values.global .Values.global.postgresql }}{{ .Values.global.postgresql.host | default \"postgresql.tools.svc.cluster.local\" }}:{{ .Values.global.postgresql.port | default 5432 }}{{ else }}postgresql.tools.svc.cluster.local:5432{{ end }}/payment_gateway"
     data:
       redis:
+        # -- Maximum time to establish a Redis connection
+        connect-timeout: "${REDIS_CONNECT_TIMEOUT:5s}"
+        # -- Maximum time to execute a Redis command
+        timeout: "${REDIS_COMMAND_TIMEOUT:5s}"
         # -- Redis host
         host: "{{ if and .Values.global .Values.global.redis }}{{ .Values.global.redis.host | default \"redis.tools.svc.cluster.local\" }}{{ else }}redis.tools.svc.cluster.local{{ end }}"
         # -- Redis port

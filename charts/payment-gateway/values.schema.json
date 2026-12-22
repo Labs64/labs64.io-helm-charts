@@ -92,13 +92,19 @@
           "additionalProperties": false,
           "description": "Payment Gateway application properties bound under the Spring prefix `payment-gateway`",
           "properties": {
+            "execution-lease-duration": {
+              "default": "${PAYMENT_GATEWAY_EXECUTION_LEASE_DURATION:PT5M}",
+              "description": "Duration of the payment execution lease used when coordinating payment operations",
+              "title": "execution-lease-duration",
+              "type": "string"
+            },
             "idempotency": {
               "additionalProperties": false,
               "description": "Generic HTTP idempotency storage and processing recovery",
               "properties": {
                 "processing-timeout": {
                   "default": "${IDEMPOTENCY_PROCESSING_TIMEOUT:PT5M}",
-                  "description": "Time after which another identical request may take over an abandoned PROCESSING record",
+                  "description": "Time before an abandoned reservation can be reclaimed; an execution with an unknown outcome is not retried automatically",
                   "title": "processing-timeout",
                   "type": "string"
                 },
@@ -118,6 +124,7 @@
             }
           },
           "required": [
+            "execution-lease-duration",
             "idempotency"
           ],
           "title": "payment-gateway",
@@ -133,6 +140,12 @@
                 "redis": {
                   "additionalProperties": false,
                   "properties": {
+                    "connect-timeout": {
+                      "default": "${REDIS_CONNECT_TIMEOUT:5s}",
+                      "description": "Maximum time to establish a Redis connection",
+                      "title": "connect-timeout",
+                      "type": "string"
+                    },
                     "host": {
                       "default": "{{ if and .Values.global .Values.global.redis }}{{ .Values.global.redis.host | default \"redis.tools.svc.cluster.local\" }}{{ else }}redis.tools.svc.cluster.local{{ end }}",
                       "description": "Redis host",
@@ -160,9 +173,17 @@
                       ],
                       "title": "ssl",
                       "type": "object"
+                    },
+                    "timeout": {
+                      "default": "${REDIS_COMMAND_TIMEOUT:5s}",
+                      "description": "Maximum time to execute a Redis command",
+                      "title": "timeout",
+                      "type": "string"
                     }
                   },
                   "required": [
+                    "connect-timeout",
+                    "timeout",
                     "host",
                     "port",
                     "ssl"
