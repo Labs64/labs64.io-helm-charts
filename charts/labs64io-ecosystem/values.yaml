@@ -319,7 +319,7 @@ clickhouse:
   image:
     registry: docker.io
     repository: clickhouse/clickhouse-server
-    tag: "26.10"
+    tag: "26.12"
   # -- Size of the data volume (StatefulSet volumeClaimTemplate).
   persistence:
     size: 20Gi
