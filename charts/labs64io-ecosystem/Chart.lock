@@ -31,9 +31,9 @@ dependencies:
   version: 6.3.21
 - name: traefik
   repository: https://traefik.github.io/charts
-  version: 42.4.0
+  version: 42.4.3
 - name: mock-oidc
   repository: file://../mock-oidc
   version: 0.1.6
-digest: sha256:45750ef10dc8b5c6cfea33e6a4586ca6cf24f5bc4d769a11f304dd2fc0724202
-generated: "2026-12-23T22:46:59.83148927Z"
+digest: sha256:bafda38e657210183896ff860cb9e5f512932337466a3ed278295f3a67d0c283
+generated: "2026-12-23T22:47:26.954858932Z"

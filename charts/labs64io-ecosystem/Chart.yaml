@@ -77,7 +77,7 @@ dependencies:
   # version helmfile.yaml.gotmpl uses (the `traefik` release) so local dev and the published
   # path agree.
   - name: traefik
-    version: "42.4.0"
+    version: "42.4.3"
     repository: https://traefik.github.io/charts
     condition: traefik.enabled
   # Dev-only IdP (opt-in, additionally gated on demoMode — see templates/_guards.tpl).
