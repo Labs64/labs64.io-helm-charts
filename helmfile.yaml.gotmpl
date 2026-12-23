@@ -64,7 +64,7 @@ releases:
   - name: traefik
     namespace: tools
     chart: traefik/traefik
-    version: 42.4.0
+    version: 42.4.3
     values:
       - overrides/traefik/values.{{ .Environment.Name }}.yaml
     labels:
@@ -139,7 +139,7 @@ releases:
     installed: {{ eq $idp "keycloak" }}
     namespace: tools
     chart: oci://ghcr.io/codecentric/helm-charts/keycloakx
-    version: 7.4.0
+    version: 7.4.1
     values:
       - ./overrides/keycloak/values.yaml
       - ./overrides/keycloak/values.{{ .Environment.Name }}.yaml
@@ -172,7 +172,7 @@ releases:
   - name: opentelemetry-collector
     namespace: monitoring
     chart: open-telemetry/opentelemetry-collector
-    version: 0.178.3
+    version: 0.185.0
     values:
       - overrides/opentelemetry/values-collector.{{ .Environment.Name }}.yaml
     labels:
