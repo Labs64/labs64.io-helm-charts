@@ -181,7 +181,7 @@ releases:
   - name: prometheus
     namespace: monitoring
     chart: prometheus-community/kube-prometheus-stack
-    version: 93.11.1
+    version: 96.8.1
     values:
       - overrides/prometheus/values.{{ .Environment.Name }}.yaml
     labels:
