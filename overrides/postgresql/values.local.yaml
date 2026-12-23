@@ -4,7 +4,7 @@
 # above it; labs64.io-workspace default.json).
 image:
   # renovate-digest: datasource=docker depName=docker.io/bitnami/postgresql version=latest
-  digest: "sha256:f6165e04250e7db79db6f7edaf894710573d12bd2310cac85b1c8109f79e0fdb"
+  digest: "sha256:ba3a722cc92ac9117df59b3253734667e805fab90b01f4df50368f7964d44567"
 
 auth:
   postgresPassword: postgres
