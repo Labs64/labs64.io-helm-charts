@@ -144,7 +144,7 @@ topologySpreadConstraints:
 #   helm template traefik traefik/traefik --version <v> -f overrides/traefik/values.aws.yaml N \
 #     --show-only templates/extra-objects.yaml
 # The only difference allowed is the chart's rule on `secrets`. Then update chart-pin.
-# chart-pin: traefik 42.4.0
+# chart-pin: traefik 43.3.1
 rbac:
   enabled: false
 extraObjects:
@@ -166,10 +166,10 @@ extraObjects:
         resources: ["endpointslices"]
         verbs: ["list", "watch"]
       - apiGroups: [""]
-        resources: ["pods"]
-        verbs: ["get"]
-      - apiGroups: [""]
         resources: ["namespaces"]
+        verbs: ["list", "watch"]
+      - apiGroups: ["certificates.k8s.io"]
+        resources: ["clustertrustbundles"]
         verbs: ["list", "watch"]
       - apiGroups: ["extensions", "networking.k8s.io"]
         resources: ["ingressclasses"]
@@ -178,10 +178,10 @@ extraObjects:
         resources: ["ingressroutes", "ingressroutetcps", "ingressrouteudps", "middlewares", "middlewaretcps", "serverstransports", "serverstransporttcps", "tlsoptions", "tlsstores", "traefikservices"]
         verbs: ["get", "list", "watch"]
       - apiGroups: ["gateway.networking.k8s.io"]
-        resources: ["backendtlspolicies", "gatewayclasses", "gateways", "grpcroutes", "httproutes", "referencegrants", "tcproutes", "tlsroutes"]
+        resources: ["backendtlspolicies", "gatewayclasses", "gateways", "grpcroutes", "httproutes", "listenersets", "referencegrants", "tcproutes", "tlsroutes"]
         verbs: ["get", "list", "watch"]
       - apiGroups: ["gateway.networking.k8s.io"]
-        resources: ["backendtlspolicies/status", "gatewayclasses/status", "gateways/status", "grpcroutes/status", "httproutes/status", "tcproutes/status", "tlsroutes/status"]
+        resources: ["backendtlspolicies/status", "gatewayclasses/status", "gateways/status", "grpcroutes/status", "httproutes/status", "listenersets/status", "tcproutes/status", "tlsroutes/status"]
         verbs: ["update"]
   - |
     apiVersion: rbac.authorization.k8s.io/v1

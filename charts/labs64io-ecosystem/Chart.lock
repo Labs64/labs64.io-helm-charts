@@ -4,7 +4,7 @@ dependencies:
   version: 0.15.21
 - name: authz-pdp
   repository: file://../authz-pdp
-  version: 0.8.14
+  version: 0.8.15
 - name: checkout
   repository: file://../checkout
   version: 0.11.29
@@ -19,7 +19,7 @@ dependencies:
   version: 0.15.43
 - name: api-docs
   repository: file://../api-docs
-  version: 0.9.16
+  version: 0.9.17
 - name: customer-portal
   repository: file://../customer-portal
   version: 0.10.12
@@ -34,6 +34,6 @@ dependencies:
   version: 43.3.1
 - name: mock-oidc
   repository: file://../mock-oidc
-  version: 0.1.6
-digest: sha256:d707dedff823db1d6119d00e6948e0f33aee4611bc0150148bc5ddd8b1c8d593
-generated: "2026-12-23T22:50:58.090952596Z"
+  version: 0.1.7
+digest: sha256:cf72d03b7ffb9aeeeb90d667539cbd34b50c770fbac94b0a7adccc8bbd724146
+generated: "2026-12-23T23:58:18.714098+01:00"
