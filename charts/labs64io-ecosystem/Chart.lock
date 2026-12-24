@@ -10,7 +10,7 @@ dependencies:
   version: 0.11.30
 - name: payment-gateway
   repository: file://../payment-gateway
-  version: 0.10.33
+  version: 0.10.34
 - name: reporting
   repository: file://../reporting
   version: 0.1.19
@@ -35,5 +35,5 @@ dependencies:
 - name: mock-oidc
   repository: file://../mock-oidc
   version: 0.1.7
-digest: sha256:abea6a0dc61c0578cf956c616b2ec0f65c5dfab45225faf3ee3a37b2f0c184b8
-generated: "2026-12-24T08:04:17.479562939Z"
+digest: sha256:d952e511967693f348884a11a21d1c5e6a9c467d4dfb575db3f3e02c6db1529c
+generated: "2026-12-24T08:12:41.558927715Z"
