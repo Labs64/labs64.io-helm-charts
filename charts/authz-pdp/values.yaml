@@ -10,10 +10,10 @@ image:
   pullPolicy: IfNotPresent
   # -- Overrides the image tag whose default is the chart appVersion.
   tag: ""
-  # renovate-digest: datasource=docker depName=ghcr.io/cerbos/cerbos version=0.57.0
+  # renovate-digest: datasource=docker depName=ghcr.io/cerbos/cerbos version=0.58.0
 
   # -- Pin the image by digest (`sha256:<64 hex>`). Takes precedence over `tag`, so a deployment cannot follow a moved tag. This is the image index of the Cerbos version in Chart.yaml's appVersion: Renovate moves both together (the annotation above names the version), and `just check-pins` fails if they differ.
-  digest: "sha256:e5e3b150b3cb0090975605254f255164567d67e233634199fb20972e3eaff300"
+  digest: "sha256:ef8fcc8b7a1b67fab17023113947b8f549a6225abca6cd693725242ad09322b4"
 
 imagePullSecrets: []
 nameOverride: ""

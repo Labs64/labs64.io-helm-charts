@@ -251,7 +251,7 @@
               "type": "string"
             },
             "tag": {
-              "default": "26.10",
+              "default": "26.12",
               "title": "tag",
               "type": "string"
             }
@@ -694,7 +694,7 @@
           "description": "Pinned by digest (the multi-arch image index; PostgreSQL 18.7). The subchart defaults to\n`latest`, and docker.io/bitnami/postgresql carries no other tag: a re-pull could move the\nPostgreSQL MAJOR under an existing PVC, and PostgreSQL refuses to start on a data directory\nwritten by a different major, a routine pod restart that presents as data loss. The digest\nwins over the tag; Renovate moves it (the annotation below), so a major upgrade is a reviewed\npull request, not a pod restart.",
           "properties": {
             "digest": {
-              "default": "sha256:f6165e04250e7db79db6f7edaf894710573d12bd2310cac85b1c8109f79e0fdb",
+              "default": "sha256:ba3a722cc92ac9117df59b3253734667e805fab90b01f4df50368f7964d44567",
               "description": "renovate-digest: datasource=docker depName=docker.io/bitnami/postgresql version=latest",
               "title": "digest",
               "type": "string"
@@ -901,7 +901,7 @@
           "description": "This is bitnami/valkey (Chart.yaml aliases it \"redis\" — see the dependency comment\nthere), matching the engine AWS ElastiCache runs (Valkey 9.1).\nPinned by digest (the multi-arch image index; Valkey 9.1): docker.io/bitnami/valkey carries only\n`latest`, so a re-pull could change the minor line under the same chart. Lower stakes than\nPostgreSQL (no on-disk major-version barrier), pinned for the same reproducibility. Renovate\nmoves it (the annotation below).",
           "properties": {
             "digest": {
-              "default": "sha256:dc39ba054b5d4192d3ebff4ac6643f155e656fc7809c1b2e8df86e2c0a39f204",
+              "default": "sha256:67111b663b484d6bc540890084215bc970ac0e7a9aa8f1c80cc6c26dd63df859",
               "description": "renovate-digest: datasource=docker depName=docker.io/bitnami/valkey version=latest",
               "title": "digest",
               "type": "string"
