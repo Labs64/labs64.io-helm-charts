@@ -262,7 +262,7 @@
       "description": "This sets the container image more information can be found here: https://kubernetes.io/docs/concepts/containers/images/",
       "properties": {
         "digest": {
-          "default": "sha256:b16440ea0ea50829c3ff9f62c36f2df46fb55923a29724c48142b063301bfe08",
+          "default": "sha256:f515e4f7f43af715473a264015125817d2c6c5751085ce310653ce04183e7872",
           "description": "Pin the image by digest (`sha256:\u003c64 hex\u003e`). Takes precedence over `tag` — the release pipeline sets it so a deployment cannot follow a moved tag.",
           "title": "digest",
           "type": "string"
