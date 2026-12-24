@@ -26,7 +26,7 @@ image:
   # -- Overrides the image tag whose default is the chart appVersion.
   tag: ""
   # -- Pin the image by digest (`sha256:<64 hex>`). Takes precedence over `tag` — the release pipeline sets it so a deployment cannot follow a moved tag.
-  digest: "sha256:bb634f3dc945a010901490ff3318f349a1ef4a0be948a448e9684fad0972531f"
+  digest: "sha256:e520a19dbff196ddf40302c5ab843a8a5fd6346bf4d8ec6b20d5fdb5ade9863d"
 
 # -- This is for the secrets for pulling an image from a private repository more information can be found here: https://kubernetes.io/docs/tasks/configure-pod-container/pull-image-private-registry/
 imagePullSecrets: []
