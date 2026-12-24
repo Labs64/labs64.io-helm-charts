@@ -3,7 +3,6 @@
   "additionalProperties": false,
   "properties": {
     "affinity": {
-      "additionalProperties": false,
       "required": [],
       "title": "affinity",
       "type": "object"
@@ -388,7 +387,6 @@
           "type": "object"
         },
         "ingressFrom": {
-          "default": "null",
           "description": "In-namespace workloads (app.kubernetes.io/name) allowed to call the ports, besides the ingress\ncontroller and this chart's own pods (helm test). `[]` admits no other caller; null (the default)\nkeeps the namespace-wide rule.",
           "items": {
             "type": "string"
@@ -426,13 +424,11 @@
       "type": "object"
     },
     "nodeSelector": {
-      "additionalProperties": false,
       "required": [],
       "title": "nodeSelector",
       "type": "object"
     },
     "podAnnotations": {
-      "additionalProperties": false,
       "description": "This is for setting Kubernetes Annotations to a Pod.\nFor more information checkout: https://kubernetes.io/docs/concepts/overview/working-with-objects/annotations/",
       "required": [],
       "title": "podAnnotations",
@@ -460,14 +456,12 @@
       "type": "object"
     },
     "podLabels": {
-      "additionalProperties": false,
       "description": "This is for setting Kubernetes Labels to a Pod.\nFor more information checkout: https://kubernetes.io/docs/concepts/overview/working-with-objects/labels/",
       "required": [],
       "title": "podLabels",
       "type": "object"
     },
     "podSecurityContext": {
-      "additionalProperties": false,
       "required": [],
       "title": "podSecurityContext",
       "type": "object"
@@ -1015,7 +1009,6 @@
             "additionalProperties": false,
             "properties": {
               "emptyDir": {
-                "additionalProperties": false,
                 "required": [],
                 "title": "emptyDir",
                 "type": "object"
@@ -1036,7 +1029,6 @@
             "additionalProperties": false,
             "properties": {
               "emptyDir": {
-                "additionalProperties": false,
                 "required": [],
                 "title": "emptyDir",
                 "type": "object"
@@ -1057,7 +1049,6 @@
             "additionalProperties": false,
             "properties": {
               "emptyDir": {
-                "additionalProperties": false,
                 "required": [],
                 "title": "emptyDir",
                 "type": "object"
@@ -1078,7 +1069,6 @@
             "additionalProperties": false,
             "properties": {
               "emptyDir": {
-                "additionalProperties": false,
                 "required": [],
                 "title": "emptyDir",
                 "type": "object"
@@ -1099,7 +1089,6 @@
             "additionalProperties": false,
             "properties": {
               "emptyDir": {
-                "additionalProperties": false,
                 "required": [],
                 "title": "emptyDir",
                 "type": "object"
@@ -1120,7 +1109,6 @@
             "additionalProperties": false,
             "properties": {
               "emptyDir": {
-                "additionalProperties": false,
                 "required": [],
                 "title": "emptyDir",
                 "type": "object"

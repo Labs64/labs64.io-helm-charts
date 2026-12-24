@@ -3,7 +3,6 @@
   "additionalProperties": false,
   "properties": {
     "affinity": {
-      "additionalProperties": false,
       "required": [],
       "title": "affinity",
       "type": "object"
@@ -206,7 +205,6 @@
       "description": "Gateway routes published by this module (rendered by chart-libs.gateway-routes)",
       "properties": {
         "annotations": {
-          "additionalProperties": false,
           "description": "Annotations for fallback Ingress",
           "required": [],
           "title": "annotations",
@@ -820,7 +818,6 @@
       "type": "object"
     },
     "nodeSelector": {
-      "additionalProperties": false,
       "required": [],
       "title": "nodeSelector",
       "type": "object"
@@ -886,14 +883,12 @@
       "type": "object"
     },
     "podLabels": {
-      "additionalProperties": false,
       "description": "This is for setting Kubernetes Labels to a Pod.\nFor more information checkout: https://kubernetes.io/docs/concepts/overview/working-with-objects/labels/",
       "required": [],
       "title": "podLabels",
       "type": "object"
     },
     "podSecurityContext": {
-      "additionalProperties": false,
       "required": [],
       "title": "podSecurityContext",
       "type": "object"
@@ -1423,7 +1418,6 @@
           "description": "Gateway routes published by this module (rendered by chart-libs.ui-gateway-routes)",
           "properties": {
             "annotations": {
-              "additionalProperties": false,
               "description": "Annotations for fallback Ingress",
               "required": [],
               "title": "annotations",
@@ -1716,7 +1710,6 @@
           "type": "object"
         },
         "podAnnotations": {
-          "additionalProperties": false,
           "description": "This is for setting Kubernetes Annotations to a Pod.\nFor more information checkout: https://kubernetes.io/docs/concepts/overview/working-with-objects/annotations/",
           "required": [],
           "title": "podAnnotations",
@@ -1745,7 +1738,6 @@
           "type": "object"
         },
         "podLabels": {
-          "additionalProperties": false,
           "description": "This is for setting Kubernetes Labels to a Pod.\nFor more information checkout: https://kubernetes.io/docs/concepts/overview/working-with-objects/labels/",
           "required": [],
           "title": "podLabels",
@@ -1961,7 +1953,6 @@
           "description": "This section builds out the service account more information can be found here: https://kubernetes.io/docs/concepts/security/service-accounts/",
           "properties": {
             "annotations": {
-              "additionalProperties": false,
               "description": "Annotations to add to the service account",
               "required": [],
               "title": "annotations",

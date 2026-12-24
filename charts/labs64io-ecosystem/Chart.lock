@@ -1,28 +1,28 @@
 dependencies:
 - name: authgateway
   repository: file://../authgateway
-  version: 0.15.21
+  version: 0.15.22
 - name: authz-pdp
   repository: file://../authz-pdp
-  version: 0.8.15
+  version: 0.8.16
 - name: checkout
   repository: file://../checkout
-  version: 0.11.30
+  version: 0.11.31
 - name: payment-gateway
   repository: file://../payment-gateway
-  version: 0.10.35
+  version: 0.10.36
 - name: reporting
   repository: file://../reporting
-  version: 0.1.20
+  version: 0.1.21
 - name: auditflow
   repository: file://../auditflow
-  version: 0.15.44
+  version: 0.15.45
 - name: api-docs
   repository: file://../api-docs
-  version: 0.9.17
+  version: 0.9.18
 - name: customer-portal
   repository: file://../customer-portal
-  version: 0.10.12
+  version: 0.10.13
 - name: postgresql
   repository: https://charts.bitnami.com/bitnami
   version: 18.12.34
@@ -35,5 +35,5 @@ dependencies:
 - name: mock-oidc
   repository: file://../mock-oidc
   version: 0.1.7
-digest: sha256:f8aa15b6efd23ffef4678451bd8078d1fb85cc664b772c7ebfef050196f27fa1
-generated: "2026-12-24T16:30:04.24982135Z"
+digest: sha256:efb57cb365ebf21dfd459e07ae1d16edc78357cd76f9a46a98628ee50e87af33
+generated: "2026-12-24T16:57:51.369201211Z"
