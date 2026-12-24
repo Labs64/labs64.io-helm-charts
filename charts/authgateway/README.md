@@ -1,6 +1,6 @@
 # authgateway
 
-![Version: 0.15.23](https://img.shields.io/badge/Version-0.15.23-informational?style=flat-square) ![Type: application](https://img.shields.io/badge/Type-application-informational?style=flat-square) ![AppVersion: 0.1.11](https://img.shields.io/badge/AppVersion-0.1.11-informational?style=flat-square)
+![Version: 0.15.24](https://img.shields.io/badge/Version-0.15.24-informational?style=flat-square) ![Type: application](https://img.shields.io/badge/Type-application-informational?style=flat-square) ![AppVersion: 0.1.12](https://img.shields.io/badge/AppVersion-0.1.12-informational?style=flat-square)
 
 Labs64.IO :: Auth Gateway (ForwardAuth + Middlewares)
 
@@ -53,8 +53,8 @@ Labs64.IO :: Auth Gateway (ForwardAuth + Middlewares)
 | externalSecrets.storeName | string | `"local-kubernetes-store"` |  |
 | extraConfigChecksums | list | `["configmap-routes","configmap-static-policies"]` | Roll the ACS whenever the generated routes / static-route ConfigMaps change (checksum/config already covers configmap.yaml; these are the extra dynamically generated ConfigMaps this chart mounts). |
 | fullnameOverride | string | `"authgateway"` | Fixed resource-name prefix (instead of the default "<release>-authgateway") so module charts can reference the shared middlewares by a stable name regardless of release name. Also fixes the name of this chart's own Deployment/Service, which is why authGateway.serviceName below must match this value. |
-| image | object | `{"digest":"sha256:b16440ea0ea50829c3ff9f62c36f2df46fb55923a29724c48142b063301bfe08","pullPolicy":"IfNotPresent","repository":"labs64/authgateway-traefik","tag":""}` | This sets the container image more information can be found here: https://kubernetes.io/docs/concepts/containers/images/ |
-| image.digest | string | `"sha256:b16440ea0ea50829c3ff9f62c36f2df46fb55923a29724c48142b063301bfe08"` | Pin the image by digest (`sha256:<64 hex>`). Takes precedence over `tag` — the release pipeline sets it so a deployment cannot follow a moved tag. |
+| image | object | `{"digest":"sha256:f515e4f7f43af715473a264015125817d2c6c5751085ce310653ce04183e7872","pullPolicy":"IfNotPresent","repository":"labs64/authgateway-traefik","tag":""}` | This sets the container image more information can be found here: https://kubernetes.io/docs/concepts/containers/images/ |
+| image.digest | string | `"sha256:f515e4f7f43af715473a264015125817d2c6c5751085ce310653ce04183e7872"` | Pin the image by digest (`sha256:<64 hex>`). Takes precedence over `tag` — the release pipeline sets it so a deployment cannot follow a moved tag. |
 | image.pullPolicy | string | `"IfNotPresent"` | This sets the pull policy for images. |
 | image.tag | string | `""` | Overrides the image tag whose default is the chart appVersion. |
 | imagePullSecrets | list | `[]` | This is for the secrets for pulling an image from a private repository more information can be found here: https://kubernetes.io/docs/tasks/configure-pod-container/pull-image-private-registry/ |
