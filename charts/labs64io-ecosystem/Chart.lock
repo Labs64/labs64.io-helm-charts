@@ -13,7 +13,7 @@ dependencies:
   version: 0.10.37
 - name: reporting
   repository: file://../reporting
-  version: 0.1.21
+  version: 0.1.22
 - name: auditflow
   repository: file://../auditflow
   version: 0.15.45
@@ -35,5 +35,5 @@ dependencies:
 - name: mock-oidc
   repository: file://../mock-oidc
   version: 0.1.7
-digest: sha256:1eba6b75c92a38046c1673af1a81724cf08fd4bc7d153543d1073da55f1b7f81
-generated: "2026-12-24T17:13:39.6402546Z"
+digest: sha256:1ce47052516cdbca03bdd3a20b827f3495e27852d797f9a87c53a2679dc5c4b1
+generated: "2026-12-24T17:38:57.702495629Z"
