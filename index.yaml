@@ -3,6 +3,34 @@ entries:
   api-docs:
   - apiVersion: v2
     appVersion: v5.36.0
+    created: "2026-12-24T17:10:58.431826746Z"
+    dependencies:
+    - name: chart-libs
+      repository: file://../chart-libs
+      version: 0.8.12
+    description: 'Labs64.IO :: Swagger UI'
+    digest: 47e942e215719bc5beee0837515388fdfb6ebfd83d940ccb6ecedde3accee20c
+    home: https://labs64.io
+    icon: https://raw.githubusercontent.com/Labs64/.github/refs/heads/master/assets/labs64-avatar-128x128.png
+    keywords:
+    - labs64io
+    - ecosystem
+    - api
+    - documentation
+    - swagger
+    maintainers:
+    - email: info@labs64.com
+      name: Labs64
+      url: https://labs64.io
+    name: api-docs
+    sources:
+    - https://github.com/Labs64/labs64.io-helm-charts
+    type: application
+    urls:
+    - https://github.com/Labs64/labs64.io-helm-charts/releases/download/api-docs-0.9.18/api-docs-0.9.18.tgz
+    version: 0.9.18
+  - apiVersion: v2
+    appVersion: v5.36.0
     created: "2026-12-24T07:40:01.771112238Z"
     dependencies:
     - name: chart-libs
@@ -1603,6 +1631,34 @@ entries:
   auditflow:
   - apiVersion: v2
     appVersion: 0.1.25
+    created: "2026-12-24T17:10:58.626161137Z"
+    dependencies:
+    - name: chart-libs
+      repository: file://../chart-libs
+      version: 0.8.12
+    description: 'Labs64.IO :: AuditFlow - Scalable Audit Logging for Modern Microservices'
+    digest: 3ae539acb310534dd7dd268a2341296c7ce7e1b06081d5f8f6d45fe8d19b0589
+    home: https://labs64.io
+    icon: https://raw.githubusercontent.com/Labs64/.github/refs/heads/master/assets/labs64-avatar-128x128.png
+    keywords:
+    - labs64io
+    - ecosystem
+    - auditflow
+    - audit
+    maintainers:
+    - email: info@labs64.com
+      name: Labs64
+      url: https://labs64.io
+    name: auditflow
+    sources:
+    - https://github.com/Labs64/labs64.io-helm-charts
+    - https://github.com/Labs64/labs64.io-auditflow
+    type: application
+    urls:
+    - https://github.com/Labs64/labs64.io-helm-charts/releases/download/auditflow-0.15.45/auditflow-0.15.45.tgz
+    version: 0.15.45
+  - apiVersion: v2
+    appVersion: 0.1.25
     created: "2026-12-24T08:28:42.944238446Z"
     dependencies:
     - name: chart-libs
@@ -3111,6 +3167,40 @@ entries:
   authgateway:
   - apiVersion: v2
     appVersion: 0.1.10
+    created: "2026-12-24T17:10:58.812540069Z"
+    dependencies:
+    - name: chart-libs
+      repository: file://../chart-libs
+      version: 0.8.12
+    description: 'Labs64.IO :: Auth Gateway (ForwardAuth + Middlewares)'
+    digest: fb9941e36004b14b6b1918b4d10d6b3a8f923ce2080e7e2ee24755153b6891de
+    home: https://labs64.io
+    icon: https://raw.githubusercontent.com/Labs64/.github/refs/heads/master/assets/labs64-avatar-128x128.png
+    keywords:
+    - labs64io
+    - ecosystem
+    - traefik
+    - authgateway
+    - security
+    - authentication
+    - authorization
+    - oauth2
+    - oidc
+    - middleware
+    maintainers:
+    - email: info@labs64.com
+      name: Labs64
+      url: https://labs64.io
+    name: authgateway
+    sources:
+    - https://github.com/Labs64/labs64.io-helm-charts
+    - https://github.com/Labs64/labs64.io-authgateway/tree/master/traefik
+    type: application
+    urls:
+    - https://github.com/Labs64/labs64.io-helm-charts/releases/download/authgateway-0.15.22/authgateway-0.15.22.tgz
+    version: 0.15.22
+  - apiVersion: v2
+    appVersion: 0.1.10
     created: "2026-11-21T13:46:35.142597115Z"
     dependencies:
     - name: chart-libs
@@ -3314,6 +3404,36 @@ entries:
     - https://github.com/Labs64/labs64.io-helm-charts/releases/download/authgateway-0.15.16/authgateway-0.15.16.tgz
     version: 0.15.16
   authz-pdp:
+  - apiVersion: v2
+    appVersion: 0.58.0
+    created: "2026-12-24T17:10:59.015729548Z"
+    dependencies:
+    - name: chart-libs
+      repository: file://../chart-libs
+      version: 0.8.12
+    description: 'Labs64.IO :: Cerbos PDP — central authorization decision point'
+    digest: 5dbb1850c86358d6f5a461597dbcf2b34a05fdae43a10ef0deced48bc59e9e0b
+    home: https://labs64.io
+    icon: https://raw.githubusercontent.com/Labs64/.github/refs/heads/master/assets/labs64-avatar-128x128.png
+    keywords:
+    - labs64io
+    - ecosystem
+    - cerbos
+    - authorization
+    - pdp
+    - security
+    maintainers:
+    - email: info@labs64.com
+      name: Labs64
+      url: https://labs64.io
+    name: authz-pdp
+    sources:
+    - https://github.com/Labs64/labs64.io-helm-charts
+    - https://github.com/cerbos/cerbos
+    type: application
+    urls:
+    - https://github.com/Labs64/labs64.io-helm-charts/releases/download/authz-pdp-0.8.16/authz-pdp-0.8.16.tgz
+    version: 0.8.16
   - apiVersion: v2
     appVersion: 0.58.0
     created: "2026-12-24T07:40:01.999825274Z"
@@ -4303,6 +4423,35 @@ entries:
     - https://github.com/Labs64/labs64.io-helm-charts/releases/download/chart-libs-0.0.1/chart-libs-0.0.1.tgz
     version: 0.0.1
   checkout:
+  - apiVersion: v2
+    appVersion: 0.0.17
+    created: "2026-12-24T17:10:59.224295239Z"
+    dependencies:
+    - name: chart-libs
+      repository: file://../chart-libs
+      version: 0.8.12
+    description: 'Labs64.IO :: Checkout - Commerce-Ready Platform for Digital Sales
+      Enablement'
+    digest: aca988521222434c038f8e190a777891517fe692122dff240fbce2172217c7a9
+    home: https://labs64.io
+    icon: https://raw.githubusercontent.com/Labs64/.github/refs/heads/master/assets/labs64-avatar-128x128.png
+    keywords:
+    - labs64io
+    - ecosystem
+    - ecommerce
+    - checkout
+    maintainers:
+    - email: info@labs64.com
+      name: Labs64
+      url: https://labs64.io
+    name: checkout
+    sources:
+    - https://github.com/Labs64/labs64.io-helm-charts
+    - https://github.com/Labs64/labs64.io-checkout
+    type: application
+    urls:
+    - https://github.com/Labs64/labs64.io-helm-charts/releases/download/checkout-0.11.31/checkout-0.11.31.tgz
+    version: 0.11.31
   - apiVersion: v2
     appVersion: 0.0.17
     created: "2026-12-24T08:12:31.216161253Z"
@@ -5351,6 +5500,36 @@ entries:
   customer-portal:
   - apiVersion: v2
     appVersion: 0.0.1
+    created: "2026-12-24T17:10:59.434478624Z"
+    dependencies:
+    - name: chart-libs
+      repository: file://../chart-libs
+      version: 0.8.12
+    description: 'Labs64.IO :: Customer Portal UI – Frontend Interface for the Labs64
+      Customer Portal, built with Vite and Vue 3.'
+    digest: b1b770a71e915ad1b50cffbae94caa1f2d8596cb8741de21614bf4c361c14336
+    home: https://labs64.io
+    icon: https://raw.githubusercontent.com/Labs64/.github/refs/heads/master/assets/labs64-avatar-128x128.png
+    keywords:
+    - labs64io
+    - ecosystem
+    - customer-portal
+    - frontend
+    - vue
+    maintainers:
+    - email: info@labs64.com
+      name: Labs64
+      url: https://labs64.io
+    name: customer-portal
+    sources:
+    - https://github.com/Labs64/labs64.io-helm-charts
+    - https://github.com/Labs64/labs64.io-customer-portal
+    type: application
+    urls:
+    - https://github.com/Labs64/labs64.io-helm-charts/releases/download/customer-portal-0.10.13/customer-portal-0.10.13.tgz
+    version: 0.10.13
+  - apiVersion: v2
+    appVersion: 0.0.1
     created: "2026-11-21T13:46:35.792992158Z"
     dependencies:
     - name: chart-libs
@@ -5855,6 +6034,80 @@ entries:
     - https://github.com/Labs64/labs64.io-helm-charts/releases/download/customer-portal-0.4.0/customer-portal-0.4.0.tgz
     version: 0.4.0
   labs64io-ecosystem:
+  - apiVersion: v2
+    created: "2026-12-24T17:10:59.743161944Z"
+    dependencies:
+    - condition: authgateway.enabled
+      name: authgateway
+      repository: file://../authgateway
+      version: '>=0.1.0'
+    - condition: authz-pdp.enabled
+      name: authz-pdp
+      repository: file://../authz-pdp
+      version: '>=0.1.0'
+    - condition: checkout.enabled
+      name: checkout
+      repository: file://../checkout
+      version: '>=0.1.0'
+    - condition: payment-gateway.enabled
+      name: payment-gateway
+      repository: file://../payment-gateway
+      version: '>=0.1.0'
+    - condition: reporting.enabled
+      name: reporting
+      repository: file://../reporting
+      version: '>=0.1.0'
+    - condition: auditflow.enabled
+      name: auditflow
+      repository: file://../auditflow
+      version: '>=0.1.0'
+    - condition: api-docs.enabled
+      name: api-docs
+      repository: file://../api-docs
+      version: '>=0.1.0'
+    - condition: customer-portal.enabled
+      name: customer-portal
+      repository: file://../customer-portal
+      version: '>=0.1.0'
+    - condition: postgresql.enabled
+      name: postgresql
+      repository: https://charts.bitnami.com/bitnami
+      version: 18.12.34
+    - alias: redis
+      condition: redis.enabled
+      name: valkey
+      repository: https://charts.bitnami.com/bitnami
+      version: 7.0.2
+    - condition: traefik.enabled
+      name: traefik
+      repository: https://traefik.github.io/charts
+      version: 43.4.0
+    - condition: mock-oidc.enabled
+      name: mock-oidc
+      repository: file://../mock-oidc
+      version: '>=0.1.0'
+    description: 'Labs64.IO :: Umbrella chart for deploying the Labs64.IO ecosystem
+      and optional infrastructure'
+    digest: 314f26dc2ae4cb68002990a7a33a9712b8d37e54f373aedf3e57944a4ad52a2d
+    home: https://labs64.io
+    icon: https://raw.githubusercontent.com/Labs64/.github/refs/heads/master/assets/labs64-avatar-128x128.png
+    keywords:
+    - labs64
+    - labs64io
+    - ecosystem
+    - microservices
+    - platform
+    maintainers:
+    - email: info@labs64.com
+      name: Labs64
+      url: https://labs64.io
+    name: labs64io-ecosystem
+    sources:
+    - https://github.com/Labs64/labs64.io-helm-charts
+    type: application
+    urls:
+    - https://github.com/Labs64/labs64.io-helm-charts/releases/download/labs64io-ecosystem-0.20.128/labs64io-ecosystem-0.20.128.tgz
+    version: 0.20.128
   - apiVersion: v2
     created: "2026-12-24T16:35:47.832375576Z"
     dependencies:
@@ -15138,6 +15391,39 @@ entries:
   payment-gateway:
   - apiVersion: v2
     appVersion: 0.0.23
+    created: "2026-12-24T17:11:00.018596785Z"
+    dependencies:
+    - name: chart-libs
+      repository: file://../chart-libs
+      version: 0.8.12
+    description: 'Labs64.IO :: Payment Gateway - Universal Payment Gateway for PSP
+      Integration'
+    digest: 21e28362a3a80ff926eaf61d636e5b197edf46bf6d3846144c015265e2deeb3b
+    home: https://labs64.io
+    icon: https://raw.githubusercontent.com/Labs64/.github/refs/heads/master/assets/labs64-avatar-128x128.png
+    keywords:
+    - labs64io
+    - ecosystem
+    - ecommerce
+    - payment
+    - gateway
+    - psp
+    - stripe
+    - paypal
+    maintainers:
+    - email: info@labs64.com
+      name: Labs64
+      url: https://labs64.io
+    name: payment-gateway
+    sources:
+    - https://github.com/Labs64/labs64.io-helm-charts
+    - https://github.com/Labs64/labs64.io-payment-gateway
+    type: application
+    urls:
+    - https://github.com/Labs64/labs64.io-helm-charts/releases/download/payment-gateway-0.10.36/payment-gateway-0.10.36.tgz
+    version: 0.10.36
+  - apiVersion: v2
+    appVersion: 0.0.23
     created: "2026-12-24T08:47:17.567454027Z"
     dependencies:
     - name: chart-libs
@@ -16779,6 +17065,36 @@ entries:
   reporting:
   - apiVersion: v2
     appVersion: 0.0.15
+    created: "2026-12-24T17:11:00.232132105Z"
+    dependencies:
+    - name: chart-libs
+      repository: file://../chart-libs
+      version: 0.8.12
+    description: 'Labs64.IO :: Reporting - read-only reports over the events stored
+      by AuditFlow sinks'
+    digest: b63dd8a6738ef30c8966c0a263483a480638f051135fb47ad1e88466db1ba4c7
+    home: https://labs64.io
+    icon: https://raw.githubusercontent.com/Labs64/.github/refs/heads/master/assets/labs64-avatar-128x128.png
+    keywords:
+    - labs64io
+    - ecosystem
+    - reporting
+    - analytics
+    - clickhouse
+    maintainers:
+    - email: info@labs64.com
+      name: Labs64
+      url: https://labs64.io
+    name: reporting
+    sources:
+    - https://github.com/Labs64/labs64.io-helm-charts
+    - https://github.com/Labs64/labs64.io-reporting
+    type: application
+    urls:
+    - https://github.com/Labs64/labs64.io-helm-charts/releases/download/reporting-0.1.21/reporting-0.1.21.tgz
+    version: 0.1.21
+  - apiVersion: v2
+    appVersion: 0.0.15
     created: "2026-12-24T08:36:23.942925399Z"
     dependencies:
     - name: chart-libs
@@ -17407,4 +17723,4 @@ entries:
     urls:
     - https://github.com/Labs64/labs64.io-helm-charts/releases/download/reporting-0.1.0/reporting-0.1.0.tgz
     version: 0.1.0
-generated: "2026-12-24T16:35:48.828026167Z"
+generated: "2026-12-24T17:11:00.233253034Z"
