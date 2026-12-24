@@ -3,7 +3,6 @@
   "additionalProperties": false,
   "properties": {
     "affinity": {
-      "additionalProperties": false,
       "description": "Affinity for pod assignment\nFor more information: https://kubernetes.io/docs/concepts/scheduling-eviction/assign-pod-node/#affinity-and-anti-affinity",
       "required": [],
       "title": "affinity",
@@ -609,7 +608,6 @@
       "description": "Gateway routes published by this module (rendered by chart-libs.gateway-routes)",
       "properties": {
         "annotations": {
-          "additionalProperties": false,
           "description": "Annotations for fallback Ingress",
           "required": [],
           "title": "annotations",
@@ -1297,7 +1295,6 @@
       "type": "object"
     },
     "nodeSelector": {
-      "additionalProperties": false,
       "description": "Node labels for pod assignment\nFor more information: https://kubernetes.io/docs/concepts/scheduling-eviction/assign-pod-node/",
       "required": [],
       "title": "nodeSelector",
@@ -1357,7 +1354,6 @@
       "type": "object"
     },
     "podLabels": {
-      "additionalProperties": false,
       "description": "This is for setting Kubernetes Labels to a Pod.\nFor more information checkout: https://kubernetes.io/docs/concepts/overview/working-with-objects/labels/",
       "required": [],
       "title": "podLabels",
@@ -1424,106 +1420,6 @@
         "rules": {
           "items": {
             "anyOf": [
-              {
-                "additionalProperties": false,
-                "properties": {
-                  "apiGroups": {
-                    "items": {
-                      "anyOf": [
-                        {
-                          "type": "string"
-                        }
-                      ],
-                      "required": []
-                    },
-                    "title": "apiGroups",
-                    "type": "array"
-                  },
-                  "resources": {
-                    "items": {
-                      "anyOf": [
-                        {
-                          "type": "string"
-                        }
-                      ],
-                      "required": []
-                    },
-                    "title": "resources",
-                    "type": "array"
-                  },
-                  "verbs": {
-                    "items": {
-                      "anyOf": [
-                        {
-                          "type": "string"
-                        },
-                        {
-                          "type": "string"
-                        },
-                        {
-                          "type": "string"
-                        }
-                      ],
-                      "required": []
-                    },
-                    "title": "verbs",
-                    "type": "array"
-                  }
-                },
-                "required": [
-                  "apiGroups",
-                  "resources",
-                  "verbs"
-                ],
-                "type": "object"
-              },
-              {
-                "additionalProperties": false,
-                "properties": {
-                  "apiGroups": {
-                    "items": {
-                      "anyOf": [
-                        {
-                          "type": "string"
-                        }
-                      ],
-                      "required": []
-                    },
-                    "title": "apiGroups",
-                    "type": "array"
-                  },
-                  "resources": {
-                    "items": {
-                      "anyOf": [
-                        {
-                          "type": "string"
-                        }
-                      ],
-                      "required": []
-                    },
-                    "title": "resources",
-                    "type": "array"
-                  },
-                  "verbs": {
-                    "items": {
-                      "anyOf": [
-                        {
-                          "type": "string"
-                        }
-                      ],
-                      "required": []
-                    },
-                    "title": "verbs",
-                    "type": "array"
-                  }
-                },
-                "required": [
-                  "apiGroups",
-                  "resources",
-                  "verbs"
-                ],
-                "type": "object"
-              },
               {
                 "additionalProperties": false,
                 "properties": {

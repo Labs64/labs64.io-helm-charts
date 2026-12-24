@@ -3,7 +3,6 @@
   "additionalProperties": false,
   "properties": {
     "affinity": {
-      "additionalProperties": false,
       "required": [],
       "title": "affinity",
       "type": "object"
@@ -28,15 +27,6 @@
           "description": "Identity headers copied from the Auth Gateway response onto the upstream request (the Auth Gateway emits every one on each 2xx, so client values can never pass through)",
           "items": {
             "anyOf": [
-              {
-                "type": "string"
-              },
-              {
-                "type": "string"
-              },
-              {
-                "type": "string"
-              },
               {
                 "type": "string"
               }
@@ -179,18 +169,6 @@
             "anyOf": [
               {
                 "type": "string"
-              },
-              {
-                "type": "string"
-              },
-              {
-                "type": "string"
-              },
-              {
-                "type": "string"
-              },
-              {
-                "type": "string"
               }
             ],
             "required": []
@@ -258,9 +236,6 @@
       "description": "Roll the ACS whenever the generated routes / static-route ConfigMaps change\n(checksum/config already covers configmap.yaml; these are the extra dynamically\ngenerated ConfigMaps this chart mounts).",
       "items": {
         "anyOf": [
-          {
-            "type": "string"
-          },
           {
             "type": "string"
           }
@@ -542,7 +517,6 @@
           "type": "object"
         },
         "ingressFrom": {
-          "default": "null",
           "description": "In-namespace workloads (app.kubernetes.io/name) allowed to call the ports, besides the ingress\ncontroller and this chart's own pods (helm test). `[]` admits no other caller; null (the default)\nkeeps the namespace-wide rule.",
           "items": {
             "type": "string"
@@ -612,7 +586,6 @@
       "type": "object"
     },
     "nodeSelector": {
-      "additionalProperties": false,
       "required": [],
       "title": "nodeSelector",
       "type": "object"
@@ -694,7 +667,6 @@
       "type": "object"
     },
     "podAnnotations": {
-      "additionalProperties": false,
       "description": "This is for setting Kubernetes Annotations to a Pod.\nFor more information checkout: https://kubernetes.io/docs/concepts/overview/working-with-objects/annotations/",
       "required": [],
       "title": "podAnnotations",
@@ -723,14 +695,12 @@
       "type": "object"
     },
     "podLabels": {
-      "additionalProperties": false,
       "description": "This is for setting Kubernetes Labels to a Pod.\nFor more information checkout: https://kubernetes.io/docs/concepts/overview/working-with-objects/labels/",
       "required": [],
       "title": "podLabels",
       "type": "object"
     },
     "podSecurityContext": {
-      "additionalProperties": false,
       "required": [],
       "title": "podSecurityContext",
       "type": "object"
@@ -1127,9 +1097,6 @@
                   "anyOf": [
                     {
                       "type": "string"
-                    },
-                    {
-                      "type": "string"
                     }
                   ],
                   "required": []
@@ -1169,9 +1136,6 @@
                   "anyOf": [
                     {
                       "type": "string"
-                    },
-                    {
-                      "type": "string"
                     }
                   ],
                   "required": []
@@ -1209,9 +1173,6 @@
               "scopes": {
                 "items": {
                   "anyOf": [
-                    {
-                      "type": "string"
-                    },
                     {
                       "type": "string"
                     }
@@ -1264,7 +1225,7 @@
       "type": "array"
     },
     "volumeMounts": {
-      "description": "tmp: readOnlyRootFilesystem above means the app needs somewhere writable for whatever a\nPython process ends up wanting (tempfile module, etc.) — same pattern as auditflow's main\ncontainer.",
+      "description": "tmp: readOnlyRootFilesystem above means the app needs somewhere writable for whatever a\nPython process ends up wanting (tempfile module, etc.) — same pattern as auditflow's main\ncontainer.\nVolumeMounts on the output Deployment definition: the generated routes and static policies, and /tmp.",
       "items": {
         "anyOf": [
           {
@@ -1346,6 +1307,7 @@
       "type": "array"
     },
     "volumes": {
+      "description": "Volumes on the output Deployment definition, backing the volumeMounts above.",
       "items": {
         "anyOf": [
           {
@@ -1412,7 +1374,6 @@
             "additionalProperties": false,
             "properties": {
               "emptyDir": {
-                "additionalProperties": false,
                 "required": [],
                 "title": "emptyDir",
                 "type": "object"
@@ -1459,8 +1420,6 @@
     "lifecycle",
     "observability",
     "autoscaling",
-    "volumes",
-    "volumeMounts",
     "nodeSelector",
     "tolerations",
     "affinity",
@@ -1479,7 +1438,9 @@
     "buffering",
     "compress",
     "applicationType",
-    "extraConfigChecksums"
+    "extraConfigChecksums",
+    "volumeMounts",
+    "volumes"
   ],
   "type": "object"
 }

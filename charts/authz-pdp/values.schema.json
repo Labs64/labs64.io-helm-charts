@@ -3,7 +3,6 @@
   "additionalProperties": false,
   "properties": {
     "affinity": {
-      "additionalProperties": false,
       "required": [],
       "title": "affinity",
       "type": "object"
@@ -216,9 +215,6 @@
             "anyOf": [
               {
                 "type": "integer"
-              },
-              {
-                "type": "integer"
               }
             ],
             "required": []
@@ -243,13 +239,11 @@
       "type": "object"
     },
     "nodeSelector": {
-      "additionalProperties": false,
       "required": [],
       "title": "nodeSelector",
       "type": "object"
     },
     "podAnnotations": {
-      "additionalProperties": false,
       "required": [],
       "title": "podAnnotations",
       "type": "object"
@@ -276,13 +270,11 @@
       "type": "object"
     },
     "podLabels": {
-      "additionalProperties": false,
       "required": [],
       "title": "podLabels",
       "type": "object"
     },
     "podSecurityContext": {
-      "additionalProperties": false,
       "required": [],
       "title": "podSecurityContext",
       "type": "object"
@@ -507,7 +499,6 @@
       "additionalProperties": false,
       "properties": {
         "annotations": {
-          "additionalProperties": false,
           "required": [],
           "title": "annotations",
           "type": "object"

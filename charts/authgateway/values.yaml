@@ -155,19 +155,6 @@ autoscaling:
   targetCPUUtilizationPercentage: 80
   # targetMemoryUtilizationPercentage: 80
 
-# -- Additional volumes on the output Deployment definition.
-volumes: []
-# - name: foo
-#   secret:
-#     secretName: mysecret
-#     optional: false
-
-# -- Additional volumeMounts on the output Deployment definition.
-volumeMounts: []
-# - name: foo
-#   mountPath: "/etc/foo"
-#   readOnly: true
-
 nodeSelector: {}
 
 tolerations: []
@@ -384,6 +371,7 @@ extraConfigChecksums:
 # tmp: readOnlyRootFilesystem above means the app needs somewhere writable for whatever a
 # Python process ends up wanting (tempfile module, etc.) — same pattern as auditflow's main
 # container.
+# -- VolumeMounts on the output Deployment definition: the generated routes and static policies, and /tmp.
 volumeMounts:
   - name: routes
     mountPath: /app/routes
@@ -394,6 +382,7 @@ volumeMounts:
   - name: tmp
     mountPath: /tmp
 
+# -- Volumes on the output Deployment definition, backing the volumeMounts above.
 volumes:
   - name: routes
     configMap:
