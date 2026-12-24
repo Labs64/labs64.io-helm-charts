@@ -12,8 +12,8 @@ image:
   # the chart moves, `just check-pins` fails until the chart's appVersion is read (`helm show chart
   # open-telemetry/opentelemetry-collector --version <v>`) and both lines below are updated, here
   # and in values-collector.aws.yaml.
-  # chart-pin: opentelemetry-collector 0.178.3
-  tag: 0.163.2
+  # chart-pin: opentelemetry-collector 0.185.0
+  tag: 0.167.0
 
 presets:
   logsCollection:

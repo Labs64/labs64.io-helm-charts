@@ -1,6 +1,6 @@
 # labs64io-ecosystem
 
-![Version: 0.20.118](https://img.shields.io/badge/Version-0.20.118-informational?style=flat-square) ![Type: application](https://img.shields.io/badge/Type-application-informational?style=flat-square)
+![Version: 0.20.126](https://img.shields.io/badge/Version-0.20.126-informational?style=flat-square) ![Type: application](https://img.shields.io/badge/Type-application-informational?style=flat-square)
 
 Labs64.IO :: Umbrella chart for deploying the Labs64.IO ecosystem and optional infrastructure
 
@@ -29,9 +29,9 @@ Labs64.IO :: Umbrella chart for deploying the Labs64.IO ecosystem and optional i
 | file://../mock-oidc | mock-oidc | >=0.1.0 |
 | file://../payment-gateway | payment-gateway | >=0.1.0 |
 | file://../reporting | reporting | >=0.1.0 |
-| https://charts.bitnami.com/bitnami | postgresql | 18.12.19 |
-| https://charts.bitnami.com/bitnami | redis(valkey) | 6.3.15 |
-| https://traefik.github.io/charts | traefik | 42.4.0 |
+| https://charts.bitnami.com/bitnami | postgresql | 18.12.34 |
+| https://charts.bitnami.com/bitnami | redis(valkey) | 7.0.2 |
+| https://traefik.github.io/charts | traefik | 43.3.1 |
 
 ## Values
 
@@ -54,7 +54,7 @@ Labs64.IO :: Umbrella chart for deploying the Labs64.IO ecosystem and optional i
 | clickhouse.fullnameOverride | string | `"labs64io-clickhouse"` | Pinned so a sink's service-url can be a plain address. |
 | clickhouse.image.registry | string | `"docker.io"` |  |
 | clickhouse.image.repository | string | `"clickhouse/clickhouse-server"` |  |
-| clickhouse.image.tag | string | `"26.10"` |  |
+| clickhouse.image.tag | string | `"26.12"` |  |
 | clickhouse.networkPolicy.enabled | bool | `true` |  |
 | clickhouse.networkPolicy.ingressFrom | list | `[{"podSelector":{"matchLabels":{"app.kubernetes.io/name":"auditflow"}}},{"podSelector":{"matchLabels":{"app.kubernetes.io/name":"reporting"}}}]` | Who may reach the HTTP port. @schema type: array items:   type: object   additionalProperties: true @schema |
 | clickhouse.persistence | object | `{"size":"20Gi"}` | Size of the data volume (StatefulSet volumeClaimTemplate). |
@@ -89,7 +89,7 @@ Labs64.IO :: Umbrella chart for deploying the Labs64.IO ecosystem and optional i
 | postgresql.auth.username | string | `"labs64"` |  |
 | postgresql.enabled | bool | `true` |  |
 | postgresql.fullnameOverride | string | `"labs64io-postgresql"` | Pinned so `global.postgresql.host` above can be a plain string (standalone architecture: no "-primary" suffix on the resulting service name) |
-| postgresql.image.digest | string | `"sha256:f6165e04250e7db79db6f7edaf894710573d12bd2310cac85b1c8109f79e0fdb"` |  |
+| postgresql.image.digest | string | `"sha256:ba3a722cc92ac9117df59b3253734667e805fab90b01f4df50368f7964d44567"` |  |
 | postgresql.primary | object | `{"initdb":{"scripts":{"00-labs64io-databases.sql":"SELECT 'CREATE DATABASE payment_gateway'\n  WHERE NOT EXISTS (SELECT FROM pg_database WHERE datname = 'payment_gateway')\\gexec\nSELECT 'CREATE DATABASE checkout'\n  WHERE NOT EXISTS (SELECT FROM pg_database WHERE datname = 'checkout')\\gexec\n"}},"networkPolicy":{"allowExternalEgress":false}}` | Each module owns its own database (db-per-service isolation — see the note on global.postgresql above). The Bitnami chart creates only `auth.database`, and the modules' own pre-install migration Jobs cannot create the rest: they run before this server exists. Creating them here, at first initdb, is the only point in the release where the ordering works. Runs once, on an empty data directory only — enabling a module later needs the database created by hand. @schema type: object additionalProperties: true @schema |
 | rabbitmq.auth.existingPasswordSecret | string | `"labs64io-shared-secret"` |  |
 | rabbitmq.auth.existingSecretPasswordKey | string | `"SPRING_RABBITMQ_PASSWORD"` |  |
@@ -103,7 +103,7 @@ Labs64.IO :: Umbrella chart for deploying the Labs64.IO ecosystem and optional i
 | redis.auth.existingSecretPasswordKey | string | `"SPRING_DATA_REDIS_PASSWORD"` |  |
 | redis.enabled | bool | `true` |  |
 | redis.fullnameOverride | string | `"labs64io-redis"` | Pinned so `global.redis.host` above can be a plain string (standalone architecture: the primary service is named "<fullnameOverride>-primary") |
-| redis.image.digest | string | `"sha256:dc39ba054b5d4192d3ebff4ac6643f155e656fc7809c1b2e8df86e2c0a39f204"` |  |
+| redis.image.digest | string | `"sha256:67111b663b484d6bc540890084215bc970ac0e7a9aa8f1c80cc6c26dd63df859"` |  |
 | redis.networkPolicy.allowExternalEgress | bool | `false` |  |
 | reporting.enabled | bool | `false` |  |
 | reporting.networkPolicy.extraIngressFrom[0] | string | `"labs64io-ecosystem"` |  |

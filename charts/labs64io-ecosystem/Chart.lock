@@ -4,36 +4,36 @@ dependencies:
   version: 0.15.21
 - name: authz-pdp
   repository: file://../authz-pdp
-  version: 0.8.14
+  version: 0.8.15
 - name: checkout
   repository: file://../checkout
-  version: 0.11.29
+  version: 0.11.30
 - name: payment-gateway
   repository: file://../payment-gateway
-  version: 0.10.34
+  version: 0.10.35
 - name: reporting
   repository: file://../reporting
-  version: 0.1.19
+  version: 0.1.20
 - name: auditflow
   repository: file://../auditflow
-  version: 0.15.43
+  version: 0.15.44
 - name: api-docs
   repository: file://../api-docs
-  version: 0.9.16
+  version: 0.9.17
 - name: customer-portal
   repository: file://../customer-portal
   version: 0.10.12
 - name: postgresql
   repository: https://charts.bitnami.com/bitnami
-  version: 18.12.19
+  version: 18.12.34
 - name: valkey
   repository: https://charts.bitnami.com/bitnami
-  version: 6.3.15
+  version: 7.0.2
 - name: traefik
   repository: https://traefik.github.io/charts
-  version: 42.4.0
+  version: 43.3.1
 - name: mock-oidc
   repository: file://../mock-oidc
-  version: 0.1.6
-digest: sha256:8117c1b010706487ac9abd1580f4228167ef82e15dc81a866075892774858376
-generated: "2026-12-22T14:08:38.927260244Z"
+  version: 0.1.7
+digest: sha256:ddeefa9e643b3c4b2f13a5aaf215aca4fe9e3d5f8545c5e900122504035ba4eb
+generated: "2026-12-24T09:38:51.759423+01:00"

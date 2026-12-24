@@ -64,7 +64,7 @@ releases:
   - name: traefik
     namespace: tools
     chart: traefik/traefik
-    version: 42.4.0
+    version: 43.3.1
     values:
       - overrides/traefik/values.{{ .Environment.Name }}.yaml
     labels:
@@ -78,7 +78,7 @@ releases:
     # overrides/eso to match). Any other install path must pin the same version:
     # `check-version-pins.py --print-pins` (labs64.io-workspace) lists it.
     chart: oci://ghcr.io/external-secrets/charts/external-secrets
-    version: 2.15.0
+    version: 3.0.0
     set:
       - name: installCRDs
         value: true
@@ -100,7 +100,7 @@ releases:
   - name: postgresql
     namespace: tools
     chart: bitnami/postgresql
-    version: 18.12.19
+    version: 18.12.34
     values:
       - overrides/postgresql/values.{{ .Environment.Name }}.yaml
     labels:
@@ -113,7 +113,7 @@ releases:
   - name: redis
     namespace: tools
     chart: bitnami/valkey
-    version: 6.3.15
+    version: 7.0.2
     values:
       - overrides/redis/values.{{ .Environment.Name }}.yaml
     labels:
@@ -139,7 +139,7 @@ releases:
     installed: {{ eq $idp "keycloak" }}
     namespace: tools
     chart: oci://ghcr.io/codecentric/helm-charts/keycloakx
-    version: 7.4.0
+    version: 7.4.1
     values:
       - ./overrides/keycloak/values.yaml
       - ./overrides/keycloak/values.{{ .Environment.Name }}.yaml
@@ -172,7 +172,7 @@ releases:
   - name: opentelemetry-collector
     namespace: monitoring
     chart: open-telemetry/opentelemetry-collector
-    version: 0.178.3
+    version: 0.185.0
     values:
       - overrides/opentelemetry/values-collector.{{ .Environment.Name }}.yaml
     labels:
@@ -181,7 +181,7 @@ releases:
   - name: prometheus
     namespace: monitoring
     chart: prometheus-community/kube-prometheus-stack
-    version: 93.3.0
+    version: 96.8.2
     values:
       - overrides/prometheus/values.{{ .Environment.Name }}.yaml
     labels:
@@ -190,7 +190,7 @@ releases:
   - name: loki
     namespace: monitoring
     chart: grafana-community/loki
-    version: 21.2.3
+    version: 22.6.0
     values:
       - overrides/loki/values.{{ .Environment.Name }}.yaml
     labels:
@@ -199,7 +199,7 @@ releases:
   - name: tempo
     namespace: monitoring
     chart: grafana-community/tempo
-    version: 3.2.1
+    version: 3.2.2
     values:
       - overrides/tempo/values.{{ .Environment.Name }}.yaml
     labels:
@@ -208,7 +208,7 @@ releases:
   - name: grafana
     namespace: monitoring
     chart: grafana-community/grafana
-    version: 14.4.1
+    version: 15.5.0
     values:
       - overrides/grafana/values.{{ .Environment.Name }}.yaml
     labels:
