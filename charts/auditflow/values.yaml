@@ -26,7 +26,7 @@ image:
   # -- Overrides the image tag whose default is the chart appVersion.
   tag: ""
   # -- Pin the image by digest (`sha256:<64 hex>`). Takes precedence over `tag` — the release pipeline sets it so a deployment cannot follow a moved tag.
-  digest: "sha256:fb48784d2b1fbcf7558a318ec844674d78ace93c045999fa42826868edd3284a"
+  digest: "sha256:f0c436f7cecdb263d867cdf54c8dd10299cde83c0905d6d8321540fbbcc89842"
 
 transformer:
   image:
@@ -34,7 +34,7 @@ transformer:
     pullPolicy: IfNotPresent
     tag: ""
     # -- Pin the image by digest (`sha256:<64 hex>`). Takes precedence over `tag` — the release pipeline sets it so a deployment cannot follow a moved tag.
-    digest: "sha256:9b42e830508fdc3c2e6053519dedaaf3c4c4074e70e45106f64fe547e2d704d5"
+    digest: "sha256:8a02065c2c788c441cc3ffe9ad0243cf0323d96cec9899bb5e3daa707dadd58c"
   # -- This is for setting up a service more information can be found here: https://kubernetes.io/docs/concepts/services-networking/service/
   service:
     # -- This sets the ports more information can be found here: https://kubernetes.io/docs/concepts/services-networking/service/#field-spec-ports
@@ -70,7 +70,7 @@ sink:
     pullPolicy: IfNotPresent
     tag: ""
     # -- Pin the image by digest (`sha256:<64 hex>`). Takes precedence over `tag` — the release pipeline sets it so a deployment cannot follow a moved tag.
-    digest: "sha256:228c68f7af8d00d4586c71b974905ea74615fe1591c0f56988a464c486e1c674"
+    digest: "sha256:aad3be608f8dc0d2450e7742324e5b3b832ed532903e8eb065b1cfcf9494b878"
   # -- This is for setting up a service more information can be found here: https://kubernetes.io/docs/concepts/services-networking/service/
   service:
     # -- This sets the ports more information can be found here: https://kubernetes.io/docs/concepts/services-networking/service/#field-spec-ports
